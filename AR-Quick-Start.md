@@ -13,7 +13,7 @@
 | عندك | تبي | الأمر |
 | --- | --- | --- |
 | `.iso` | ملف `.cso` أصغر | `compress` |
-| `.cso` أو `.zso` | ترجّع ملف `.iso` الأصلي | `decompress` |
+| `.cso` أو `.zso` أو `.dax` | ترجّع ملف `.iso` الأصلي | `decompress` |
 | `.cso` أو `.zso` أو `.dax` | تتأكد إنه سليم | `verify --deep` |
 | `.cso` أو `.zso` أو `.dax` غريب أو خربان | ملف `.cso` نظيف وقياسي | `repair` |
 

@@ -12,7 +12,7 @@
 | --- | --- |
 | `compress <file.iso>` | يضغط ISO إلى CSO. |
 | `compress <file.iso> --measure` | يقدّر حجم CSO بدون ما يكتب ملف. |
-| `decompress <file.cso\|file.zso>` | يرجّع CSO أو ZSO إلى ISO. |
+| `decompress <file.cso|file.zso|file.dax>` | يرجّع CSO أو ZSO أو DAX إلى ISO. |\|file.zso>` | يرجّع CSO أو ZSO إلى ISO. |
 | `verify <file>` | يفحص ملف CSO أو ZSO أو DAX. أضف `--deep` عشان يقرأ كل الأجزاء. |
 | `repair <file> -o <new.cso>` | يعيد بناء ISO أو CSO أو ZSO أو DAX إلى CSO نظيف. ما يقدر يرجّع بيانات ناقصة. |
 | `detect <file>` | يعرض صيغة الملف. |

@@ -11,7 +11,7 @@ All commands run in PowerShell, opened in the CsoKit folder ([Installation, step
 | You have | You want | Command |
 | --- | --- | --- |
 | `.iso` | a smaller `.cso` | `compress` |
-| `.cso` or `.zso` | the original `.iso` back | `decompress` |
+| `.cso`, `.zso`, or `.dax` | the original `.iso` back | `decompress` |
 | `.cso`, `.zso`, or `.dax` | to check it isn't damaged | `verify --deep` |
 | an odd or damaged `.cso`, `.zso`, or `.dax` | a clean, standard `.cso` | `repair` |
 
