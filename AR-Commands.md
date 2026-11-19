@@ -47,7 +47,7 @@
 </div>
 
 ```powershell
-.\csokit.exe compress "D:\PSP\game.iso" --profile fast
+.\csokit.exe compress "C:\PSP\game.iso" --profile fast
 ```
 
 <div dir="rtl">

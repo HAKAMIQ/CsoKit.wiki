@@ -6,6 +6,8 @@
 
 كل الأوامر تكتبها في PowerShell مفتوح داخل مجلد CsoKit ([التثبيت، الخطوة 4](AR-Installation)). وحط مسار الملف بين علامتي تنصيص.
 
+> الصور مأخوذة من ملف تجريبي ما فيه أي بيانات لعبة.
+
 ## وش الأمر اللي أحتاجه؟
 
 | عندك | تبي | الأمر |
@@ -20,37 +22,43 @@
 </div>
 
 ```powershell
-.\csokit.exe compress "D:\PSP\game.iso"
+.\csokit.exe compress "C:\PSP\game.iso"
 ```
 
 <div dir="rtl">
 
 ملف CSO ينحفظ جنب ملف ISO. إذا طلع `Status: OK` فخلاص. وملف ISO الأصلي ما يتغيّر أبداً.
 
+![ضغط ISO إلى CSO](https://raw.githubusercontent.com/wiki/HAKAMIQ/CsoKit/img-02-compress.png)
+
 ## فك CSO أو ZSO إلى ISO
 
 </div>
 
 ```powershell
-.\csokit.exe decompress "D:\PSP\game.cso"
-.\csokit.exe decompress "D:\PSP\game.zso"
+.\csokit.exe decompress "C:\PSP\game.cso"
+.\csokit.exe decompress "C:\PSP\game.zso"
 ```
 
 <div dir="rtl">
 
-ملف ISO ينحفظ جنب الملف الأصلي.
+ملف ISO ينحفظ جنب الملف الأصلي. وهنا `-o` يختار الاسم `back.iso`:
+
+![فك CSO إلى ISO](https://raw.githubusercontent.com/wiki/HAKAMIQ/CsoKit/img-04-decompress.png)
 
 ## فحص ملف
 
 </div>
 
 ```powershell
-.\csokit.exe verify "D:\PSP\game.cso" --deep
+.\csokit.exe verify "C:\PSP\game.cso" --deep
 ```
 
 <div dir="rtl">
 
 إذا طلع `Status: OK` فالملف سليم. خيار `--deep` يقرأ كل الأجزاء، وبدونه يفحص رأس ملف CSO وفهرسه بس.
+
+![فحص ملف CSO](https://raw.githubusercontent.com/wiki/HAKAMIQ/CsoKit/img-03-verify.png)
 
 > نصيحة: خل ملفك الأصلي لين تفحص الملف الجديد بـ `verify --deep`.
 
@@ -63,7 +71,7 @@
 </div>
 
 ```powershell
-.\csokit.exe compress "D:\PSP\game.iso" -o "D:\PSP\cricket.cso"
+.\csokit.exe compress "C:\PSP\game.iso" -o "C:\PSP\cricket.cso"
 ```
 
 <div dir="rtl">

@@ -45,7 +45,9 @@ Get-FileHash .\csokit-0.6.5-win-x64.zip -Algorithm SHA256
 
 <div dir="rtl">
 
-لازم يطلع لك `Native available: True`.
+لازم يطلع لك `Native available: True`:
+
+![CsoKit native-info](https://raw.githubusercontent.com/wiki/HAKAMIQ/CsoKit/img-01-native-info.png)
 
 - لو طلعت لك شاشة زرقاء من Windows مكتوب فيها "Windows protected your PC"، فهذا طبيعي لأن الأداة غير موقّعة رقمياً. إذا كان الكود في الخطوة 2 مطابق، اضغط **More info** ثم **Run anyway**.
 

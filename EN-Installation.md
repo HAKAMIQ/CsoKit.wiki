@@ -35,7 +35,9 @@ Open PowerShell in the CsoKit folder: click the folder's address bar, type `powe
 .\csokit.exe native-info
 ```
 
-You should see `Native available: True`.
+You should see `Native available: True`:
+
+![CsoKit native-info](https://raw.githubusercontent.com/wiki/HAKAMIQ/CsoKit/img-01-native-info.png)
 
 - If Windows shows a blue "Windows protected your PC" box: CsoKit isn't code-signed, so this is expected. If the file check in step 2 matched, click **More info**, then **Run anyway**.
 

@@ -43,7 +43,7 @@ You don't need any option to start. The defaults are the recommended ones. `.\cs
 | `archive-smallest` | Smallest files for storage; experimental. |
 
 ```powershell
-.\csokit.exe compress "D:\PSP\game.iso" --profile fast
+.\csokit.exe compress "C:\PSP\game.iso" --profile fast
 ```
 
 <details>
