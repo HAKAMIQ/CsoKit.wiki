@@ -10,7 +10,7 @@ You don't need any option to start. The defaults are the recommended ones. `.\cs
 | --- | --- |
 | `compress <file.iso>` | Compress ISO to CSO. |
 | `compress <file.iso> --measure` | Estimate the CSO size without writing a file. |
-| `decompress <file.cso|file.zso|file.dax>` | Turn CSO, ZSO, or DAX back into ISO. |\|file.zso>` | Turn CSO or ZSO back into ISO. |
+| `decompress <file.cso\|file.zso\|file.dax>` | Turn CSO, ZSO, or DAX back into ISO. |
 | `verify <file>` | Check a CSO, ZSO, or DAX file. Add `--deep` to read every block. |
 | `repair <file> -o <new.cso>` | Rebuild ISO, CSO, ZSO, or DAX into a clean CSO. It can't recreate missing data. |
 | `detect <file>` | Show the file format. |
